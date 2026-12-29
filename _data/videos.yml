@@ -1,0 +1,104 @@
+# Videos, in the order they appear on the page.
+# Each needs <file>.mp4 and a thumbnail <file>.jpg in https://media.bjorsq.net/videos/
+-
+  file: Rags
+  title: "Hello, I'm Rags"
+  date: "2021-01-18"
+  description: "Appearances of Rags the computerised dog in Woody Allen's Sleeper (1973)"
+-
+  file: ironing
+  title: "ironing"
+  date: "2020-04-27"
+-
+  file: ArchieEatingBeans
+  title: "Archie eating beans"
+  date: "2014-06-23"
+  description: "Archie caught on camera eating green beans for the first time"
+-
+  file: FrankiesLittleHand
+  title: "Frankie's little hand"
+  date: "2014-06-23"
+  description: "Frankie as a puppy opening the front door of out house in London."
+-
+  file: CampSiteCarnage
+  title: "Camp site carnage"
+  date: "2013-08-07"
+  description: "A tour of the camp site after torrential rain showing the newly dug flood defences"
+-
+  file: MudSlideSelset
+  title: "Mud slide into Selset reservoir"
+  date: "2013-08-07"
+  description: "Archie, Tilly, Nina and Steele sliding down the bank into Selset Reservoir"
+-
+  file: Karting
+  title: "go-karting on Archie's 11th birthday"
+  date: "2013-05-05"
+  description: "Awesome day out Karting and laser battling at Prestige Karting in Colne"
+-
+  file: BuckinghamPalaceBrassBand
+  title: "Buckingham Palace brass band"
+  date: "2013-04-07"
+  description: "Some video from Archie and Pete's tour of the London landmarks on 6th April 2013"
+-
+  file: ShowMeTheMonet
+  title: "Sally on Show me the Monet"
+  date: "2012-02-12"
+  description: "Part of the \"Show me the Monet\" BBC programme aired in 2011 which featured Sally Barker"
+-
+  file: WildSwimming
+  title: "Wild Swimming in the Dales"
+  date: "2011-08-24"
+  description: "Some footage from Horton-in-Ribblesdale and Thornton Force (on the Ingleton waterfalls walk route) of the kids doing some wild swimming in the summer of 2011."
+-
+  file: CartwrightHall
+  title: "Sally's private view at Cartwright Hall gallery"
+  date: "2011-06-29"
+  description: "The opening party in Cartwright Hall for Sally's new show with poet Andrew McMillan - Inspired by Landscape. The show is on until 11th September and you can see some of the images on her website - http://sallybarker.org/watershed/. Go see it in Cartwright Hall, Lister Park, Bradford, BD9 4NS"
+-
+  file: HotDates
+  title: "Hot Dates"
+  date: "2011-06-07"
+  description: "Ruby's year 6 play at Old Town Primary School, with some audience participation by Sally and raucous singing from the end of the performance."
+-
+  file: AfricanDrumming
+  title: "Archie and Ruby African Drumming"
+  date: "2011-06-07"
+  description: "Seneke ran some workshops for years 2 and 5 at Jenny Hammond in 2008-2009 - these are the two performances which they gave."
+-
+  file: Cartwheels
+  title: "Cartwheels in Gunpowder Park"
+  date: "2011-06-07"
+  description: "Archie, Ruby and Pete doing cartwheels on gunpowder park, 2008"
+-
+  file: LegolandWindsor
+  title: "Legoland Windsor 2009"
+  date: "2011-06-07"
+  description: "Ruby's year 5 school trip to Legoland Windsor with Jenny Hammond."
+-
+  file: FrankieDogShow
+  title: "Frankie and Ruby at the dog show"
+  date: "2011-06-07"
+  description: "Went to a dog show on Manor Heath gardens on the 5th June organised by Lurcher Link. Ruby entered Frankie in the handsome dog class, but obviously the whole thing was rigged..."
+-
+  file: Sledging
+  title: "Sledging around Midgehole Road 2009-2010"
+  date: "2011-06-07"
+-
+  file: SwimmingLumbFalls
+  title: "Swimming at Lumb Falls, 2010"
+  date: "2011-06-06"
+  description: "Some videos from a couple of visits to Lumb falls with the kids and their cousins Steele and Jake."
+-
+  file: ParadisePark
+  title: "Archie on a trip to Paradise Park"
+  date: "2011-06-06"
+  description: "Film of monkeys, penguins and meerkats with screeching small boy soundtrack."
+-
+  file: TheHighTideOrgan
+  title: "The High Tide Organ, by Liam Curtin and John Gooding, 2002"
+  date: "2011-06-05"
+  description: "Had a picnic on a very windy day by this sculpture - miles better than the panopticon over burnley! At high tide, air pressure is conducted to organ pipes within the sculpture producing musical chords based on the harmonic series in B-flat."
+-
+  file: BlackpoolRockets
+  title: "Blackpool rockets"
+  date: "2011-06-04"

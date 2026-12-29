@@ -15,3 +15,4 @@ Then open http://localhost:4000/
 
 - **Recipes:** add a Markdown file to `_posts/` with `category: recipes`
 - **Podcast episodes:** add an entry to the top of `_data/podcast.yml`; the MP3 is served from `https://media.bjorsq.net/podcast/`, and `size` is its size in bytes
+- **Videos:** add an entry to `_data/videos.yml`, and put the MP4 and a JPG thumbnail with the same name in `https://media.bjorsq.net/videos/`

@@ -86,3 +86,46 @@
            }
        }
    }
+
+.video-link span {
+    opacity: 1;
+    box-sizing: border-box;
+    padding: 0.5em;
+}
+
+.video-player {
+    box-sizing: border-box;
+    width: 960px;
+    max-width: 95vw;
+    max-height: 95vh;
+    padding: 1em;
+    border: 0;
+    background: $dark-grey;
+    color: $white;
+    &::backdrop {
+        background: rgba(0, 0, 0, 0.8);
+    }
+    video {
+        display: block;
+        width: 100%;
+        max-height: 70vh;
+        background: #000;
+    }
+    h3 {
+        margin: 0.75em 0 0.25em;
+    }
+    p {
+        margin: 0;
+    }
+    .video-close {
+        display: block;
+        margin: 0 0 0.25em auto;
+        padding: 0 0.25em;
+        border: 0;
+        background: none;
+        color: inherit;
+        font-size: 1.75em;
+        line-height: 1;
+        cursor: pointer;
+    }
+}

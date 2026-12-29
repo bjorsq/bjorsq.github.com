@@ -1,24 +1,36 @@
 window.addEventListener('DOMContentLoaded', event => {
-    /* vimeo wall */
-    const vimeo_wall = document.getElementById('vimeo_wall');
-    if ( vimeo_wall !== null ) {
-        let request = new XMLHttpRequest();
-        request.open( 'GET', 'https://vimeo.com/api/v2/bjorsq/videos.json', true );
-        request.addEventListener( 'load', function() {
-            if ( request.status >= 200 && request.status < 400 ) {
-                try {
-                    let data = JSON.parse( request.responseText );
-                    if ( data.length ) {
-                        let html = '';
-                        data.forEach( vid => {
-                            html += '<a href="'+vid.url+'" class="video-link" target="_blank"><img src="'+vid.thumbnail_large+'" /><span>'+vid.title+'</span></a>';
-                        });
-                        vimeo_wall.innerHTML = html;
-                    }
-                } catch(e) {}
+    /* videos: play in a pop-up (without this, links open the video file) */
+    const videos = document.getElementById( 'videos' );
+    if ( videos !== null && window.HTMLDialogElement ) {
+        const dialog = document.createElement( 'dialog' );
+        dialog.className = 'video-player';
+        dialog.innerHTML = '<button type="button" class="video-close" aria-label="Close">&times;</button><video controls playsinline></video><h3></h3><p></p>';
+        document.body.append( dialog );
+        const player = dialog.querySelector( 'video' );
+        videos.addEventListener( 'click', event => {
+            const link = event.target.closest( '.video-link' );
+            if ( link === null || event.ctrlKey || event.metaKey || event.shiftKey ) {
+                return;
+            }
+            event.preventDefault();
+            dialog.querySelector( 'h3' ).textContent = link.dataset.title;
+            dialog.querySelector( 'p' ).textContent = link.dataset.description;
+            dialog.setAttribute( 'aria-label', link.dataset.title );
+            player.poster = link.querySelector( 'img' ).src;
+            player.src = link.href;
+            dialog.showModal();
+            player.play().catch( () => {} );
+        });
+        dialog.addEventListener( 'click', event => {
+            if ( event.target === dialog || event.target.closest( '.video-close' ) ) {
+                dialog.close();
             }
         });
-        request.send();
+        /* stop playing and downloading when the pop-up closes */
+        dialog.addEventListener( 'close', () => {
+            player.removeAttribute( 'src' );
+            player.load();
+        });
     }
     /* podcast */
     const podcast_list = document.getElementById('podcast');

@@ -1,4 +1,8 @@
+{% assign videos_url = 'https://media.bjorsq.net/videos/' %}
         <div class="container">
-            <div id="vimeo_wall" class="flexbin">
+            <div id="videos" class="flexbin">
+            {% for video in site.data.videos %}
+                <a href="{{ videos_url }}{{ video.file }}.mp4" class="video-link" data-title="{{ video.title | escape }}" data-description="{{ video.description | escape }}"><img src="{{ videos_url }}{{ video.file }}.jpg" alt=""><span>{{ video.title | escape }}</span></a>
+            {% endfor %}
             </div>
         </div>
