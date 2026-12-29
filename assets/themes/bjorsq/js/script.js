@@ -169,7 +169,6 @@ window.addEventListener('DOMContentLoaded', event => {
          * @param {(integer|string)} b second value to sort
          * @returns {integer} -1, 0 or 1
          */
-        console.log(asc);
         return function ( a, b ) {
             /**
              * Main comparison function. Uses isNaN to distinguish between
