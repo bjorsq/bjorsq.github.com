@@ -7,8 +7,8 @@ permalink: podcast/rss.xml
 	<channel>
 		<title>bjorsq.net podcast</title>
 		<description>highlights from my MP3 player</description>		
-		<link>http://www.bjorsq.net/podcast/</link>
-		<atom:link href="http://www.bjorsq.net/podcast/rss.xml" rel="self" type="application/rss+xml" />
+		<link>https://bjorsq.net/podcast/</link>
+		<atom:link href="https://bjorsq.net/podcast/rss.xml" rel="self" type="application/rss+xml" />
 		{% if site.data.podcast %}
 			{% for episode in site.data.podcast %}
 			<item>				
