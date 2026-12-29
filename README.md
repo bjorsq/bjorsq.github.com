@@ -14,4 +14,4 @@ Then open http://localhost:4000/
 ## Adding content
 
 - **Recipes:** add a Markdown file to `_posts/` with `category: recipes`
-- **Podcast episodes:** add an entry to the top of `_data/podcast.yml`; the MP3 is served from `https://media.bjorsq.net/podcast/`
+- **Podcast episodes:** add an entry to the top of `_data/podcast.yml`; the MP3 is served from `https://media.bjorsq.net/podcast/`, and `size` is its size in bytes

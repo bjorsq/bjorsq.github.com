@@ -15,7 +15,9 @@ permalink: podcast/rss.xml
 				<title>{{ episode.title | xml_escape }}</title>
 				<description>{{ episode.description | markdownify | strip_html | xml_escape }}</description>
 				<pubDate>{{ episode.date | date: "%a, %d %b %Y %H:%M:%S %z" }}</pubDate>
-				<link>https://media.bjorsq.net/podcast/{{ episode.file | xml_escape }}</link>
+				{% assign url = episode.file | url_encode | replace: '+', '%20' | prepend: 'https://media.bjorsq.net/podcast/' %}
+				<link>{{ url }}</link>
+				<enclosure url="{{ url }}" length="{{ episode.size | default: 0 }}" type="audio/mpeg" />
 				<guid isPermaLink="false">https://podcast.bjorsq.net/{{ episode.file }}</guid>
 			</item>
 			{% endfor %}
